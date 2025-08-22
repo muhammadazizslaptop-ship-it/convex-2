@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Магазин</title>
+
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== Header 1 (FIXED) ===== -->
+  <header class="header-top">
+    <div class="container header-top__grid">
+      <!-- ЛЕВО: логотип + “бесплатный звонок” над номером -->
+      <div class="ht-left">
+        <img src="./img/image 1.svg" alt="Логотип" class="logo" />
+        <div class="call-block">
+          <span class="free-call">Бесплатный звонок</span>
+          <a href="tel:+998901234567" class="phone">+998 (90) 123-45-67</a>
+        </div>
+      </div>
+
+      <!-- ЦЕНТР: поиск товаров (только input, серый фон/текст) -->
+      <div class="ht-center">
+        <input class="search" type="text" placeholder="Поиск товаров" />
+      </div>
+
+      <!-- ПРАВО: кнопка Войти (button, серая) + геопозиция -->
+      <div class="ht-right">
+        <button type="button" class="btn btn--gray">Войти</button>
+        <div class="geo"><span class="loc-span"><i class="fa-solid fa-location-dot"></i> ЕС-166-4</span> НУР-СУЛТАН</div>
+      </div>
+    </div>
+  </header>
+
+ 
+  <nav class="header-bottom">
+    <div class="container header-bottom__grid">
+      <ul class="menu">
+        <li><a href="#">Продукты</a> <i class="fa-solid fa-arrow-down"></i></li>
+        <li><a href="#">Еда быстрого приготовления</a></li>
+        <li><a href="#">Консервы</a></li>
+        <li><a href="#">Напитки</a></li>
+        <li><a href="#">Бытовая химия</a></li>
+        <li><a href="#">Уход за собой</a></li>
+      </ul>
+
+     
+      <button type="button" class="btn btn--green cart-btn">
+        <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+        <span>Корзина 2400G И-12</span>
+      </button>
+    </div>
+  </nav>
+  
+
+<section class="products">
+    <div class="container">
+  <div class="products-header">
+    <h2>Свежие акции</h2>
+    <a href="#">Смотреть все</a>
+  </div>
+  <div class="product-grid">
+    <!-- Карточка товара -->
+    <div class="product-card">
+      <img src="./img/Tushenka.svg" alt="Тушенка">
+      <p class="product-title">Конина тушеная Улан, есть возможность в 2 строк</p>
+      <span class="product-date">28.03.2020</span>
+      <span class="product-stock">В наличии: 11 шт</span>
+      <span class="product-weight">Вес: 325гр</span>
+      <div class="product-price">
+        <span class="old-price">26 500 тг.</span>
+        <span class="new-price">24 320 тг.</span>
+      </div>
+      <div class="product-actions">
+        <button class="btn-cart">В корзину</button>
+        <div class="counter">
+          <button>-</button>
+          <input type="text" value="1">
+          <button>+</button>
+        </div>
+      </div>
+    </div>
+    <!-- Повтори ещё 3 карточки -->
+    <div class="product-card">
+      <img src="./img/Tushenka.svg" alt="Тушенка">
+      <p class="product-title">Конина тушеная Улан, есть возможность в 2 строк</p>
+      <span class="product-date">28.03.2020</span>
+      <span class="product-stock">В наличии: 11 шт</span>
+      <span class="product-weight">Вес: 325гр</span>
+      <div class="product-price">
+        <span class="old-price">26 500 тг.</span>
+        <span class="new-price">24 320 тг.</span>
+      </div>
+      <div class="product-actions">
+        <button class="btn-cart">В корзину</button>
+        <div class="counter">
+          <button>-</button>
+          <input type="text" value="1">
+          <button>+</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="./img/Tushenka.svg" alt="Тушенка">
+      <p class="product-title">Конина тушеная Улан, есть возможность в 2 строк</p>
+      <span class="product-date">28.03.2020</span>
+      <span class="product-stock">В наличии: 11 шт</span>
+      <span class="product-weight">Вес: 325гр</span>
+      <div class="product-price">
+        <span class="old-price">26 500 тг.</span>
+        <span class="new-price">24 320 тг.</span>
+      </div>
+      <div class="product-actions">
+        <button class="btn-cart">В корзину</button>
+        <div class="counter">
+          <button>-</button>
+          <input type="text" value="1">
+          <button>+</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="./img/Tushenka.svg" alt="Тушенка">
+      <p class="product-title">Конина тушеная Улан, есть возможность в 2 строк</p>
+      <span class="product-date">28.03.2020</span>
+      <span class="product-stock">В наличии: 11 шт</span>
+      <span class="product-weight">Вес: 325гр</span>
+      <div class="product-price">
+        <span class="old-price">26 500 тг.</span>
+        <span class="new-price">24 320 тг.</span>
+      </div>
+      <div class="product-actions">
+        <button class="btn-cart">В корзину</button>
+        <div class="counter">
+          <button>-</button>
+          <input type="text" value="1">
+          <button>+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    
+</body>
+</html>
