@@ -103,3 +103,34 @@
         font-size: 18px;
     }
 }
+@media (max-width: 400px) {
+  .footer-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .footer-menu {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .footer-contacts {
+    text-align: left;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .footer-icons {
+    margin-top: 10px;
+  }
+}
